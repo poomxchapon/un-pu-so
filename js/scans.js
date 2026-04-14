@@ -48,4 +48,4 @@ document.addEventListener('keydown', e => {
 });
 
 // Version
-document.getElementById('app-version').textContent = 'v0.1.1';
+document.getElementById('app-version').textContent = 'v0.1.2';
