@@ -1,5 +1,5 @@
 // Data loader — fetches family.json, merges localStorage admin edits on top
-const APP_VERSION = 'v0.1.0';
+const APP_VERSION = 'v0.1.1';
 const DATA_KEY = 'unpuso_admin_overlay_v1';
 
 async function loadFamily() {

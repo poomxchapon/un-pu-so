@@ -1,4 +1,6 @@
+html { color-scheme: only light; }
 :root {
+  color-scheme: only light;
   --paper: #f5efe1;
   --paper-dark: #ebe2ce;
   --ink: #2a1f14;

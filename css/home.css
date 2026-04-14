@@ -11,9 +11,10 @@ body.home {
 
 /* ═════════ Nav scroll effect ═════════ */
 .home-nav {
-  background: transparent;
+  background: linear-gradient(180deg, rgba(20, 12, 4, 0.72), rgba(20, 12, 4, 0));
   border-bottom: none;
   transition: background 0.3s, backdrop-filter 0.3s, border-color 0.3s;
+  padding-top: env(safe-area-inset-top, 0px);
 }
 .home-nav.scrolled {
   background: rgba(245, 239, 225, 0.92);
@@ -58,8 +59,8 @@ body.home {
 /* ═════════ Hero ═════════ */
 .hero-v2 {
   position: relative;
-  min-height: 100svh;
   min-height: 100vh;
+  min-height: 100svh;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -67,7 +68,10 @@ body.home {
   overflow: hidden;
   color: var(--paper);
   text-align: center;
-  padding: 120px 20px 80px;
+  padding-top: calc(140px + env(safe-area-inset-top, 0px));
+  padding-bottom: calc(90px + env(safe-area-inset-bottom, 0px));
+  padding-left: 20px;
+  padding-right: 20px;
 }
 .hero-bg {
   position: absolute;
@@ -96,10 +100,11 @@ body.home {
   z-index: 1;
   background:
     linear-gradient(180deg,
-      rgba(30, 20, 8, 0.55) 0%,
-      rgba(30, 20, 8, 0.35) 35%,
-      rgba(42, 31, 20, 0.85) 100%),
-    radial-gradient(ellipse at center, transparent 30%, rgba(20, 12, 4, 0.4) 100%);
+      rgba(20, 12, 4, 0.82) 0%,
+      rgba(30, 20, 8, 0.55) 22%,
+      rgba(30, 20, 8, 0.55) 55%,
+      rgba(20, 12, 4, 0.92) 100%),
+    radial-gradient(ellipse at center, transparent 20%, rgba(20, 12, 4, 0.6) 100%);
 }
 
 .hero-content {
@@ -110,12 +115,11 @@ body.home {
 
 .hero-eyebrow {
   font-family: 'Noto Sans Thai', sans-serif;
-  text-transform: uppercase;
   font-size: 13px;
   letter-spacing: 4px;
-  color: #f5c878;
+  color: #ffd88c;
   margin-bottom: 20px;
-  opacity: 0.95;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.8);
 }
 
 .hero-title {
@@ -128,31 +132,33 @@ body.home {
   font-size: clamp(42px, 9vw, 96px);
   font-weight: 700;
   letter-spacing: 1px;
-  background: linear-gradient(180deg, #fff4d0 0%, #e8c47a 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  text-shadow: 0 4px 24px rgba(0,0,0,0.5);
+  color: #ffd88c;
+  text-shadow:
+    0 2px 0 rgba(0,0,0,0.4),
+    0 4px 22px rgba(0,0,0,0.7),
+    0 0 44px rgba(0,0,0,0.6);
 }
 .hero-title .line-2 {
   display: block;
   font-size: clamp(16px, 2.4vw, 22px);
-  font-weight: 400;
-  margin-top: 8px;
+  font-weight: 500;
+  margin-top: 10px;
   letter-spacing: 1px;
-  color: rgba(245, 239, 225, 0.92);
+  color: #fff4e1;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.8);
 }
 
 .hero-desc {
   font-size: clamp(15px, 1.8vw, 17px);
   max-width: 640px;
   margin: 0 auto 34px;
-  line-height: 1.7;
-  color: rgba(245, 239, 225, 0.88);
+  line-height: 1.8;
+  color: #fff4e1;
+  text-shadow: 0 1px 8px rgba(0,0,0,0.8);
 }
 .hero-desc strong {
-  color: #fff4d0;
-  font-weight: 500;
+  color: #ffd88c;
+  font-weight: 600;
 }
 
 .hero-cta {
@@ -212,16 +218,17 @@ body.home {
   font-family: 'Noto Serif Thai', serif;
   font-size: 34px;
   font-weight: 700;
-  color: #f5c878;
+  color: #ffd88c;
   line-height: 1;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.8);
 }
 .hero-stats .lbl {
   display: block;
   font-size: 12px;
   letter-spacing: 2px;
-  text-transform: uppercase;
-  color: rgba(245, 239, 225, 0.75);
+  color: #fff4e1;
   margin-top: 6px;
+  text-shadow: 0 1px 6px rgba(0,0,0,0.8);
 }
 
 .hero-scroll {
