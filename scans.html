@@ -7,35 +7,44 @@
   <meta name="supported-color-schemes" content="light">
   <meta name="theme-color" content="#f5efe1">
   <title>เอกสารต้นฉบับ · อุน–ปุ–โส</title>
-  <link href="https://fonts.googleapis.com/css2?family=Chonburi&family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Chonburi&family=Noto+Serif+Thai:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
-<body>
-  <header class="site">
+<body class="home">
+  <header class="site home-nav scrolled" id="home-nav">
     <div class="container nav">
-      <a href="index.html" class="brand">อุน–ปุ–โส<small>UN-PU-SO FAMILY</small></a>
+      <a href="index.html" class="brand">อุน–ปุ–โส<small>UN-PU-SO</small></a>
       <nav class="nav-links">
         <a href="index.html">หน้าแรก</a>
         <a href="tree.html">ผังตระกูล</a>
         <a href="scans.html" class="active">เอกสารต้นฉบับ</a>
-        <button id="admin-btn" class="admin-btn" title="เข้าสู่ระบบแก้ไข">🔒 Admin</button>
       </nav>
+      <button class="mobile-menu" id="mobile-menu" aria-label="เมนู">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </header>
 
-  <main>
-    <section class="block">
+  <main style="padding-top: 80px;">
+    <section class="section">
       <div class="container">
-        <h2>เอกสารต้นฉบับ</h2>
-        <p class="lead">ภาพถ่ายจากหนังสือเครือญาติต้นฉบับ · คลิกเพื่อขยายดู</p>
+        <div class="section-head">
+          <div class="eyebrow">เอกสารต้นฉบับ</div>
+          <h2>ภาพถ่ายจากหนังสือเครือญาติ</h2>
+          <p class="lead">แตะเพื่อขยายดู · ๑๖ หน้า</p>
+        </div>
         <div class="gallery" id="gallery"></div>
       </div>
     </section>
   </main>
 
-  <footer class="site">
-    <div>© Un-Pu-So Family Records</div>
-    <div class="version" id="app-version">v0.1.0</div>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="foot-brand">อุน–ปุ–โส</div>
+      <div class="foot-sub">เก็บรักษาด้วยใจระลึกถึงบรรพบุรุษ</div>
+      <div class="version" id="app-version">v0.1.3</div>
+    </div>
   </footer>
 
   <div class="lightbox" id="lightbox">
@@ -43,6 +52,20 @@
     <img id="lightbox-img">
   </div>
 
+  <!-- Login Modal -->
+  <div id="login-modal" class="modal">
+    <div class="modal-box">
+      <button class="modal-close" data-close>&times;</button>
+      <h3>เข้าสู่ระบบผู้ดูแล</h3>
+      <p class="muted">ใส่รหัสผ่านเพื่อเข้าโหมดแก้ไข</p>
+      <input type="password" id="admin-pass" placeholder="รหัสผ่าน">
+      <button id="admin-submit" class="btn-primary">เข้าสู่ระบบ</button>
+      <p id="login-error" class="error hidden">รหัสผ่านไม่ถูกต้อง</p>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/admin.js"></script>
   <script src="js/scans.js"></script>
 </body>
 </html>

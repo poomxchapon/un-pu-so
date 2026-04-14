@@ -448,6 +448,29 @@ body.tree-page {
 .btn-sm.danger { color: var(--accent); }
 .btn-sm.danger:hover { background: var(--accent); color: var(--paper); border-color: var(--accent); }
 
+/* Tree page footer (stealth admin trigger) */
+.tree-footer {
+  position: absolute;
+  bottom: 6px;
+  right: 10px;
+  z-index: 4;
+  pointer-events: auto;
+}
+.tree-footer .version {
+  font-family: monospace;
+  font-size: 10px;
+  color: rgba(90, 74, 54, 0.45);
+  cursor: default;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  padding: 4px 8px;
+}
+.tree-footer .version.admin-on {
+  color: var(--accent);
+  font-weight: 600;
+}
+
 /* Admin indicator on topbar */
 .admin-indicator {
   font-size: 12px;

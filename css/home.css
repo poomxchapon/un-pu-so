@@ -558,6 +558,14 @@ body.home {
   border-radius: 12px;
   font-family: monospace;
   font-size: 11px;
+  cursor: default;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.site-footer .version.admin-on {
+  background: rgba(245, 200, 120, 0.2);
+  color: #f5c878;
 }
 
 /* ═════════ Fade-in animations (subtle) ═════════ */

@@ -26,32 +26,62 @@ function applyAdminUI() {
   if (ind) ind.classList.toggle('hidden', !on);
   const exp = document.getElementById('export-btn');
   if (exp) exp.classList.toggle('hidden', !on);
-  const btn = document.getElementById('admin-btn');
-  if (btn) btn.textContent = on ? '🔓 Logout' : '🔒 Admin';
+  // Subtle hint on version string when admin is on
+  const ver = document.getElementById('app-version');
+  if (ver) ver.classList.toggle('admin-on', on);
+}
+
+// Stealth trigger: tap on the version string in footer 3 times
+// (so no accidental opens; looks like plain text)
+function wireStealthTrigger() {
+  const ver = document.getElementById('app-version');
+  const modal = document.getElementById('login-modal');
+  if (!ver || !modal) return;
+
+  // If already admin, allow single-tap to logout
+  let tapCount = 0;
+  let tapTimer = null;
+
+  ver.addEventListener('click', () => {
+    if (isAdmin()) {
+      if (confirm('ออกจากระบบผู้ดูแล?')) setAdmin(false);
+      return;
+    }
+    tapCount++;
+    clearTimeout(tapTimer);
+    tapTimer = setTimeout(() => { tapCount = 0; }, 800);
+    if (tapCount >= 3) {
+      tapCount = 0;
+      openLogin();
+    }
+  });
+}
+
+function openLogin() {
+  const modal = document.getElementById('login-modal');
+  const pass = document.getElementById('admin-pass');
+  const err = document.getElementById('login-error');
+  if (!modal) return;
+  modal.classList.add('active');
+  if (pass) { pass.value = ''; setTimeout(() => pass.focus(), 100); }
+  if (err) err.classList.add('hidden');
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-  const btn = document.getElementById('admin-btn');
   const modal = document.getElementById('login-modal');
   const pass = document.getElementById('admin-pass');
   const submit = document.getElementById('admin-submit');
   const err = document.getElementById('login-error');
 
-  if (!btn || !modal) return;
+  wireStealthTrigger();
 
-  btn.addEventListener('click', () => {
-    if (isAdmin()) {
-      if (confirm('ออกจากระบบผู้ดูแล?')) setAdmin(false);
-    } else {
-      modal.classList.add('active');
-      pass.value = '';
-      err.classList.add('hidden');
-      setTimeout(() => pass.focus(), 100);
-    }
-  });
+  if (!modal || !pass || !submit) { applyAdminUI(); return; }
 
   modal.querySelectorAll('[data-close]').forEach(el =>
     el.addEventListener('click', () => modal.classList.remove('active')));
+  modal.addEventListener('click', e => {
+    if (e.target === modal) modal.classList.remove('active');
+  });
 
   async function tryLogin() {
     const v = pass.value;
@@ -60,7 +90,7 @@ document.addEventListener('DOMContentLoaded', () => {
       setAdmin(true);
       modal.classList.remove('active');
     } else {
-      err.classList.remove('hidden');
+      if (err) err.classList.remove('hidden');
       pass.select();
     }
   }
