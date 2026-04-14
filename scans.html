@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>เอกสารต้นฉบับ · อุน–ปู–โส</title>
+  <link href="https://fonts.googleapis.com/css2?family=Chonburi&family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="container nav">
+      <a href="index.html" class="brand">อุน–ปู–โส<small>UN-PU-SO FAMILY</small></a>
+      <nav class="nav-links">
+        <a href="index.html">หน้าแรก</a>
+        <a href="tree.html">ผังตระกูล</a>
+        <a href="scans.html" class="active">เอกสารต้นฉบับ</a>
+        <button id="admin-btn" class="admin-btn" title="เข้าสู่ระบบแก้ไข">🔒 Admin</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="block">
+      <div class="container">
+        <h2>เอกสารต้นฉบับ</h2>
+        <p class="lead">ภาพถ่ายจากหนังสือเครือญาติต้นฉบับ · คลิกเพื่อขยายดู</p>
+        <div class="gallery" id="gallery"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div>© Un-Pu-So Family Records</div>
+    <div class="version" id="app-version">v0.1.0</div>
+  </footer>
+
+  <div class="lightbox" id="lightbox">
+    <button class="close" data-close-lightbox>&times;</button>
+    <img id="lightbox-img">
+  </div>
+
+  <script src="js/scans.js"></script>
+</body>
+</html>

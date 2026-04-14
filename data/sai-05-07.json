@@ -1,0 +1,211 @@
+{
+  "sai5": {
+    "title": "สายที่ 5",
+    "root_label": "ญ. จันทร์ ปุรณะพรรค์ (บุญทรัพย์ รัตวานิช)",
+    "tree": {
+      "id": "r",
+      "name": "ญ. จันทร์ ปุรณะพรรค์",
+      "spouse": "บุญทรัพย์ รัตวานิช",
+      "children": [
+        {
+          "id": "r1",
+          "name": "ช. บุญเย็น",
+          "spouse": "กิมไก",
+          "children": [
+            { "id": "r1c1", "name": "ญ. วิไล", "spouse": "แมว ตาย", "children": [] },
+            { "id": "r1c2", "name": "ญ. อันพันธ์ รัตวานิช", "children": [] },
+            { "id": "r1c3", "name": "ญ. นิพา", "spouse": "จ้วน", "children": [] },
+            { "id": "r1c4", "name": "ญ. สุชาดา รัตวานิช", "children": [] },
+            { "id": "r1c5", "name": "ช. สุทัต รัตวานิช", "children": [] },
+            { "id": "r1c6", "name": "ช. มนตรี", "children": [] },
+            { "id": "r1c7", "name": "ญ. ชมชื่น", "children": [] },
+            { "id": "r1c8", "name": "ญ. ปัทมรัตน์", "children": [] },
+            { "id": "r1c9", "name": "ญ. ศุภวรรณ", "children": [] },
+            { "id": "r1c10", "name": "ญ. รจนวรรณ", "children": [] }
+          ]
+        },
+        {
+          "id": "r2",
+          "name": "ญ. ทองกลิ่น",
+          "spouse": "หอม ศุรินดา",
+          "children": [
+            { "id": "r2c1", "name": "ญ. จินดา", "spouse": "เกียรติ ชีวเกตุ", "children": [] },
+            { "id": "r2c2", "name": "ญ. มาลัย", "spouse": "สมศักดิ์ แม่นโพธิ์", "children": [] },
+            { "id": "r2c3", "name": "ช. พิพัฒน์", "spouse": "ศรีกาญจน์ สังพันธ์", "children": [] },
+            { "id": "r2c4", "name": "ช. บุญฤทธิ์", "spouse": "สุภาพ เจริญสุข", "children": [] },
+            { "id": "r2c5", "name": "ญ. ลักขณา", "spouse": "สุนทร", "children": [] },
+            { "id": "r2c6", "name": "ญ. สาวิตรี", "children": [] },
+            { "id": "r2c7", "name": "ช. ชาญชัย", "children": [] },
+            { "id": "r2c8", "name": "ช. สุเมธ", "children": [] },
+            { "id": "r2c9", "name": "ญ. สุภาพ", "children": [] },
+            { "id": "r2c10", "name": "ช. สุธี", "children": [] },
+            { "id": "r2c11", "name": "ญ. สุวิมล", "children": [] },
+            { "id": "r2c12", "name": "ญ. ณัฐิยา", "children": [] },
+            { "id": "r2c13", "name": "ช. ฉัตร", "children": [] }
+          ]
+        },
+        {
+          "id": "r3",
+          "name": "ช. บุญชื่น",
+          "spouse": "ไข่มุกต์",
+          "children": [
+            { "id": "r3c1", "name": "ช. สุพล", "children": [] },
+            { "id": "r3c2", "name": "ญ. คนึงนิจ", "children": [] },
+            { "id": "r3c3", "name": "ช. สุวัฒน์", "children": [] },
+            { "id": "r3c4", "name": "ช. ประมุข", "children": [] },
+            { "id": "r3c5", "name": "ญ. พิมพ์ภา", "children": [] },
+            { "id": "r3c6", "name": "ช. ใบบุญ", "children": [] }
+          ]
+        },
+        {
+          "id": "r4",
+          "name": "ญ. พวงทอง",
+          "spouse": "อรุณ โสภาโชตร",
+          "children": [
+            { "id": "r4c1", "name": "ช. ธนิต", "spouse": "อัมพร", "children": [] },
+            { "id": "r4c2", "name": "ช. กิติศาล", "spouse": "อรอวล", "children": [] },
+            { "id": "r4c3", "name": "ช. เลอศักดิ์", "spouse": "พรรณทร์", "children": [] },
+            { "id": "r4c4", "name": "ช. ประวิตร", "spouse": "ไพรัตน์", "children": [] },
+            { "id": "r4c5", "name": "ญ. ภัคพงษ์", "children": [] },
+            { "id": "r4c6", "name": "ช. เอกศักดิ์", "children": [] },
+            { "id": "r4c7", "name": "ช. จรัตน์", "children": [] },
+            { "id": "r4c8", "name": "ญ. ธนูชุ", "children": [] },
+            { "id": "r4c9", "name": "ญ. กาญจนา", "children": [] }
+          ]
+        },
+        {
+          "id": "r5",
+          "name": "ช. คุณวุฒิ",
+          "children": [
+            { "id": "r5c1", "name": "ช. อิทธิพงษ์", "children": [] },
+            { "id": "r5c2", "name": "ช. นเรนทร์", "children": [] },
+            { "id": "r5c3", "name": "ญ. รุจิรา", "children": [] }
+          ]
+        },
+        {
+          "id": "r6",
+          "name": "ช. กนก",
+          "children": []
+        },
+        {
+          "id": "r7",
+          "name": "ญ. เสริฐ",
+          "spouse": "แสงเทียน มหาวรรณ (เดือนฉาย คีตติ์[?])",
+          "children": [
+            { "id": "r7c1", "name": "ญ. มุกดา (ขาว จีนิ่ง)", "children": [] },
+            { "id": "r7c2", "name": "ช. วรสิทธิ์ วีนัส", "children": [] },
+            { "id": "r7c3", "name": "ช. ธำรงค์", "children": [] },
+            { "id": "r7c4", "name": "ช. บ้านลุคธิ์", "children": [] },
+            { "id": "r7c5", "name": "ญ. พูลลาภ", "spouse": "พ.ต. บุญเสริม วิทยธานินทร์", "children": [] }
+          ]
+        },
+        {
+          "id": "r8",
+          "name": "ช. ชาย",
+          "spouse": "อภิญญา",
+          "children": [
+            { "id": "r8c1", "name": "น.พ.พงเทพย์", "spouse": "ชาวธาราณา", "children": [] },
+            { "id": "r8c2", "name": "ญ. ลดหญล", "spouse": "สุนทร", "children": [] },
+            { "id": "r8c3", "name": "ญ. สาวิตรี", "children": [] },
+            { "id": "r8c4", "name": "ช. ชาญชัย", "children": [] }
+          ]
+        },
+        {
+          "id": "r9",
+          "name": "ช. บุญเอก",
+          "spouse": "เดือน",
+          "children": [
+            { "id": "r9c1", "name": "ช. วีระเรศร์", "children": [] },
+            { "id": "r9c2", "name": "ช. วิรัช วีระเดช", "children": [] },
+            { "id": "r9c3", "name": "ญ. พัชรีย์ กอบกิจ", "children": [] }
+          ]
+        }
+      ]
+    }
+  },
+  "sai6": {
+    "title": "สายที่ 6",
+    "root_label": "ช. บุญตอย ปุรณะพรรค์ (บัวเขียว)",
+    "tree": {
+      "id": "r",
+      "name": "ช. บุญตอย ปุรณะพรรค์",
+      "spouse": "บัวเขียว",
+      "children": [
+        {
+          "id": "r1",
+          "name": "ช. สุ่ม",
+          "spouse": "ผัด (น้อย)",
+          "children": [
+            { "id": "r1c1", "name": "ช. แก้ว", "spouse": "บัวผัน", "children": [] },
+            { "id": "r1c2", "name": "ช. พุฒ", "spouse": "แดง", "children": [] },
+            { "id": "r1c3", "name": "ญ. พวงผกา", "spouse": "ชิงชัย วรเพชร", "children": [] }
+          ]
+        },
+        {
+          "id": "r2",
+          "name": "ช. บุญฐ หรือ ธีระ",
+          "spouse": "เกียงคำ",
+          "children": [
+            { "id": "r2c1", "name": "ช. บุญธุ หรือ ธีระ", "spouse": "ประยูรศรี", "children": [] },
+            { "id": "r2c2", "name": "ช. ดิเรก", "spouse": "รัชนี", "children": [] },
+            { "id": "r2c3", "name": "ช. โอพันธ์", "spouse": "ศิริรัตน์", "children": [] },
+            { "id": "r2c4", "name": "ช. ไพโรจน์", "spouse": "มัทนา", "children": [] },
+            { "id": "r2c5", "name": "ญ. อัมพิกา", "spouse": "บังคมศีติสาร", "children": [] },
+            { "id": "r2c6", "name": "ญ. ลักษณา", "spouse": "พ.ท.เอกชัย ศูนยะไกร", "children": [] },
+            { "id": "r2c7", "name": "ญ. น.ส.นิภาพรรณ ปุรณะพรรค์", "children": [] },
+            { "id": "r2c8", "name": "ญ. ประกายวรรณ", "spouse": "ทวีสิทธิกร", "children": [] },
+            { "id": "r2c9", "name": "ช. วิชาญ ปุรณะพรรค์", "spouse": "เครือวัลย์", "children": [] },
+            { "id": "r2c10", "name": "ญ. พรทิพย์", "spouse": "ปรีชา สุขเกษม", "children": [] },
+            { "id": "r2c11", "name": "ญ. วราภรณ์", "spouse": "นิคย์ สุริยะค่ำ", "children": [] },
+            { "id": "r2c12", "name": "ญ. น.ส.วนิดา ปุรณะพรรค์", "children": [] }
+          ]
+        }
+      ]
+    }
+  },
+  "sai7": {
+    "title": "สายที่ 7",
+    "root_label": "ญ. พริ้ง ปุรณะพรรค์ (พระพิสัยสุนทร การณ์ ณ ถลาง)",
+    "tree": {
+      "id": "r",
+      "name": "ญ. พริ้ง ปุรณะพรรค์",
+      "spouse": "พระพิสัยสุนทร การณ์ ณ ถลาง",
+      "children": [
+        { "id": "r1", "name": "ช. พฤกษ์", "spouse": "ทองคำ", "children": [] },
+        { "id": "r2", "name": "ช. ดรุณ", "spouse": "มล. เอื้อน", "children": [] },
+        {
+          "id": "r3",
+          "name": "ช. ภุชงค์",
+          "spouse": "เฉลิมศรี",
+          "children": [
+            { "id": "r3c1", "name": "ศศิธร", "children": [] },
+            { "id": "r3c2", "name": "สถาพร", "children": [] },
+            { "id": "r3c3", "name": "อรวรรณ", "children": [] },
+            { "id": "r3c4", "name": "ช. พรพรหม", "children": [] },
+            { "id": "r3c5", "name": "ช. พรเทพ", "children": [] },
+            { "id": "r3c6", "name": "ช. สันติสุข", "children": [] }
+          ]
+        },
+        {
+          "id": "r4",
+          "name": "ช. พิทยา ณ ถลาง",
+          "children": [
+            { "id": "r4c1", "name": "ช. มารุต", "children": [] },
+            { "id": "r4c2", "name": "ช. ยุทธนา", "children": [] },
+            { "id": "r4c3", "name": "ญ. วราวัตน์", "children": [] },
+            { "id": "r4c4", "name": "ช. จักรกฤษณ์", "children": [] },
+            { "id": "r4c5", "name": "ญ. สุรีภรณ์", "children": [] },
+            { "id": "r4c6", "name": "ญ. สุวลักษณ์", "children": [] },
+            { "id": "r4c7", "name": "ญ. อนงค์น้อย", "children": [] },
+            { "id": "r4c8", "name": "ช. ศักดิ์ชาย", "children": [] },
+            { "id": "r4c9", "name": "ช. หน่อย", "children": [] },
+            { "id": "r4c10", "name": "ญ. อาพันธ์", "children": [] },
+            { "id": "r4c11", "name": "ญ. มณีพันธ์", "children": [] },
+            { "id": "r4c12", "name": "ญ. พรนีย์", "children": [] },
+            { "id": "r4c13", "name": "ช. พนมพร", "children": [] }
+          ]
+        }
+      ]
+    }
+  }
+}
